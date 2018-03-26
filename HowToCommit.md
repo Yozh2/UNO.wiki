@@ -50,7 +50,7 @@
 #### 2.2. Add remote from original repository in your forked repository:
 ```bash
     cd into/cloned/fork-repo
-    git remote add upstream https://github.com/MIPTPythonExpressCource/UNO.git
+    git remote add upstream https://github.com/Yozh2/UNO.git
     git fetch upstream
 ```
 #### 2.3. Updating your fork from original repo to keep up with their changes:
@@ -118,6 +118,6 @@ git push
 [ref-commit]: http://gitref.org/basic/#commit
 [ref-push]: http://gitref.org/remotes/#push
 [pull-request]: https://help.github.com/articles/creating-a-pull-request
-[original-repo]: https://github.com/MIPTPythonExpressCource/UNO
-[manual]: https://github.com/MIPTPythonExpressCource/UNO/wiki/Руководство-по-совместной-разработке
+[original-repo]: https://github.com/Yozh2/UNO
+[manual]: https://github.com/Yozh2/UNO/wiki/Руководство-по-совместной-разработке
 [GitHub]: https://github.com
